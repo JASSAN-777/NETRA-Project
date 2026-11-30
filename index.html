@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETRA robot Monitoring System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--part1-->
+    <header class="topbar">
+   <div class="brand">
+         <div class="brand-logo">N</div>
+         <div>
+            <h1>NETRA</h1>
+            <p>ROBOT MISSION CONTROL</p>
+         </div>
+</div>
+<!--part2-->
+<nav>
+    
+        <a href="#dashboard">Dashboard</a>
+        <a href="#fleet">Fleet</a>
+        <a href="#telementry">Telementry</a>
+        <a href="#alerts">Alerts</a>
+</nav>
+    
+<!--part3-->
+<div class="header-right">
+       <span class="online-dot"></span>
+       <span>SYSTEM ONLINE</span>
+       <strong id="clock">--:--:--</strong>
+    </div>
+    <!---part4-->
+    <button id="dispact-open" type="button">+DISPATCH MISSION</button>
+    
+</header>
+     <main class ="page">
+
+   <section class ="kpi-grid">
+    <artical class="kpi-card">
+
+   <span>ROVERS ONLINE</span
+    <h2 id="online-count">6/6</h2>
+<p> Active Rover Units</p>
+   </artical>
+
+   <artical class=" kpi-card">
+      <span>AVERAGE BATTERY LIFE</span>
+<h2 id ="averagy-battery"> 78%</h2>
+<p> Average Battery Level</p>
+    </artical>
+    
+<artical class=" kpi-card">
+       <span> open alerts</span>
+       
+       <h2 id="alert-count">7</h2>
+         <p> Active Alerts</p>
+         </artical>
+    
+         <artical class=" kpi-card">
+       <span > DISTANCE TODAY</span>
+       <h2 id ="distance"> 13.8 km</h2>
+         <p> Total Distance Travelled</p>
+            </artical>
+            
+            </main>
+            <script src ="script.js"></script>
+       
+       </body>
+       </html>
